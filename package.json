@@ -1,0 +1,21 @@
+{
+  "name": "politicas-ikonic-main",
+  "version": "1.0.0",
+  "description": "Sistema de Políticas de Privacidad y Eliminación de Cuentas - Taxi Fedeamigo",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx http-server . -p 8080 -o",
+    "dev": "npx http-server . -p 8080 -o -c-1",
+    "serve": "npx http-server . -p 8080"
+  },
+  "keywords": [
+    "politicas",
+    "privacidad",
+    "taxi-fedeamigo"
+  ],
+  "author": "Taxi Fedeamigo",
+  "license": "ISC",
+  "devDependencies": {},
+  "dependencies": {}
+}
+
